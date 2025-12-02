@@ -1,0 +1,36 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtualenvs
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# HF / Whisper / general cache
+.cache/
+huggingface/
+whisper/
+
+# Generated pipeline outputs
+pipeline_outputs/
+asr.txt
+cases.json
+summaries.json
+pipeline_output*.json
+pipeline_output*.csv
+pipeline_output*.xlsx
+
+# Local scratch notes
+how to use make.text
+
+# Uploads & local audio (keep out of git)
+uploads/
+*.wav
+*.mp3
+*.m4a

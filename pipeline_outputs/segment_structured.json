@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "text_snippet": "Hello, this is Devanj calling from the Central Patient Coordination Desk. I'm just doing a quick handover note for today's incoming patients. I'll go over the details one by one.",
+      "name": "Devanj Calling From The Central Patient Coordination Desk. I'M Just Doing A Quick",
+      "age": null,
+      "sex": null,
+      "vitals": {},
+      "priority": null,
+      "recommended_tests": [],
+      "departments": [],
+      "confidence": 0.2
+    },
+    {
+      "text_snippet": "First patient. The name is Mr Rajesh Kumar, age 58. He has been admitted for chest pain and shortness of breath. He has a known history of hypertension and type 2 diabetes. is vitals on arrival. Blood pressure 168 over 102, oxygen saturation 89% pulse 112. We need to schedule an urgent cardiology evaluation and arrange an ECG, troponin test and chest x-ray priority high.",
+      "name": "Mr Rajesh Kumar",
+      "age": 58,
+      "sex": "male",
+      "vitals": {
+        "bp_systolic": 168,
+        "bp_diastolic": 102,
+        "bp_raw": "168/102",
+        "oxygen": 89,
+        "pulse": 112
+      },
+      "priority": "high",
+      "recommended_tests": [
+        "chest x-ray",
+        "ecg",
+        "troponin"
+      ],
+      "departments": [
+        "cardiology",
+        "orthopedics",
+        "radiology"
+      ],
+      "confidence": 0.71
+    },
+    {
+      "text_snippet": "Second patient, the patient name is Ms. Arthivarma age 32. She is coming in after a road accident. Primary concerns include left arm fracture, mild concussion symptoms and multiple abrasions. Vitals BP 118 over 74, Oxygen 97% Pulse 86. We need orthopedic consultation. ct scan of the head and x-ray of the left arm priority medium",
+      "name": "Ms. Arthivarma Age",
+      "age": 32,
+      "sex": "female",
+      "vitals": {
+        "bp_systolic": 118,
+        "bp_diastolic": 74,
+        "bp_raw": "118/74",
+        "oxygen": 97,
+        "pulse": 86
+      },
+      "priority": "medium",
+      "recommended_tests": [
+        "ct scan",
+        "x-ray"
+      ],
+      "departments": [
+        "orthopedics",
+        "radiology"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "text_snippet": "3rd patient, this is baby Rohan, male, 2 years old. The mother reports persistent fever, vomiting and reduced activity for the last 24 hours. Temperatures recorded at home was 102.5 Fahrenheit. Current vitals pulse 130 oxygen 95 percent doctor requested CBC urine test and an immediate pediatric consultation. Priority high.",
+      "name": "Baby Rohan",
+      "age": 2,
+      "sex": "male",
+      "vitals": {
+        "oxygen": 95,
+        "pulse": 130,
+        "temp_c": 39.2
+      },
+      "priority": "high",
+      "recommended_tests": [
+        "cbc",
+        "urine test"
+      ],
+      "departments": [
+        "pediatrics"
+      ],
+      "confidence": 0.64
+    },
+    {
+      "text_snippet": "4th patient, named Mrs. Shalning Gupta, age 47, she complains of severe low abdomen pain and nausea. Known history gallstones recommended ultrasound on the abdomen and liver function test, vitals, 132/88, pulse 92, oxygen 98%, priority low to medium. That's all the current list. Please log all all four cases, assign them to the respective departments and notify the on duty doctor. end of the report.",
+      "name": "Mrs. Shalning Gupta",
+      "age": 47,
+      "sex": "female",
+      "vitals": {
+        "oxygen": 98,
+        "pulse": 92
+      },
+      "priority": "low",
+      "recommended_tests": [
+        "ultrasound"
+      ],
+      "departments": [
+        "radiology"
+      ],
+      "confidence": 0.57
+    }
+  ]
+}

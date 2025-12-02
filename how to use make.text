@@ -1,0 +1,16 @@
+How to Use
+
+Build image
+make build
+
+Run whole pipeline
+make pipeline
+
+Run individual stages
+make asr
+make segment
+make postprocess
+make summarize
+
+Clean all generated outputs
+make clean

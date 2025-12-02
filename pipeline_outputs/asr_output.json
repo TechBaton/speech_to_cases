@@ -1,0 +1,85 @@
+{
+  "text": "Hello, this is Devanj calling from the Central Patient Coordination Desk. I'm just doing a quick handover note for today's incoming patients. I'll go over the details one by one. First patient. The name is Mr Rajesh Kumar, age 58. He has been admitted for chest pain and shortness of breath. He has a known history of hypertension and type 2 diabetes. is vitals on arrival. Blood pressure 168 over 102, oxygen saturation 89% pulse 112. We need to schedule an urgent cardiology evaluation and arrange an ECG, troponin test and chest x-ray priority high. Second patient, the patient name is Ms. Arthivarma age 32. She is coming in after a road accident. Primary concerns include left arm fracture, mild concussion symptoms and multiple abrasions. Vitals BP 118 over 74, Oxygen 97% Pulse 86. We need orthopedic consultation. city scan of the head and x-ray of the left arm priority medium 3rd patient, this is baby Rohan, male, 2 years old. The mother reports persistent fever, vomiting and reduced activity for the last 24 hours. Temperatures recorded at home was 102.5 Fahrenheit. Current vitals pulse 130 oxygen 95 percent doctor requested CBC urine test and an immediate pediatric consultation. Priority high. 4th patient, named Mrs. Shalning Gupta, age 47, she complains of severe low abdomen pain and nausea. Known history gal stones recommended ultrasound on the abdomen and liver function test, vitals, BP132 or 88, pulse 92, oxygen 98%, priority low to medium. That's all the current list. Please log all all four cases, assign them to the respective departments and notify the on duty doctor. end of the report.",
+  "segments": [
+    {
+      "start": 0.9600000000000006,
+      "end": 4.960000000000001,
+      "text": "Hello, this is Devanj calling from the Central Patient Coordination Desk."
+    },
+    {
+      "start": 5.31,
+      "end": 8.83,
+      "text": "I'm just doing a quick handover note for today's incoming patients."
+    },
+    {
+      "start": 9.329999999999993,
+      "end": 12.809999999999993,
+      "text": "I'll go over the details one by one. First patient."
+    },
+    {
+      "start": 13.349999999999907,
+      "end": 19.429999999999907,
+      "text": "The name is Mr Rajesh Kumar, age 58. He has been admitted for chest pain and shortness of breath."
+    },
+    {
+      "start": 19.829999999999995,
+      "end": 23.509999999999994,
+      "text": "He has a known history of hypertension and type 2 diabetes."
+    },
+    {
+      "start": 24.090000000000156,
+      "end": 25.430000000000156,
+      "text": "is vitals on arrival."
+    },
+    {
+      "start": 25.860000000000223,
+      "end": 51.14000000000023,
+      "text": "Blood pressure 168 over 102, oxygen saturation 89% pulse 112. We need to schedule an urgent cardiology evaluation and arrange an ECG, troponin test and chest x-ray priority high. Second patient, the patient name is Ms. Arthivarma age 32. She is coming in after a road accident."
+    },
+    {
+      "start": 52.920000000001245,
+      "end": 60.12000000000125,
+      "text": "Primary concerns include left arm fracture, mild concussion symptoms and multiple abrasions."
+    },
+    {
+      "start": 60.570000000001535,
+      "end": 69.93000000000154,
+      "text": "Vitals BP 118 over 74, Oxygen 97% Pulse 86. We need orthopedic consultation."
+    },
+    {
+      "start": 70.3800000000019,
+      "end": 74.6000000000019,
+      "text": "city scan of the head and x-ray of the left arm priority medium"
+    },
+    {
+      "start": 75.12000000000208,
+      "end": 87.00000000000207,
+      "text": "3rd patient, this is baby Rohan, male, 2 years old. The mother reports persistent fever, vomiting and reduced activity for the last 24 hours. Temperatures recorded at"
+    },
+    {
+      "start": 87.51000000000255,
+      "end": 98.31000000000255,
+      "text": "home was 102.5 Fahrenheit. Current vitals pulse 130 oxygen 95 percent doctor requested CBC"
+    },
+    {
+      "start": 98.97000000000298,
+      "end": 103.05000000000298,
+      "text": "urine test and an immediate pediatric consultation. Priority high."
+    },
+    {
+      "start": 103.68000000000316,
+      "end": 124.16000000000317,
+      "text": "4th patient, named Mrs. Shalning Gupta, age 47, she complains of severe low abdomen pain and nausea. Known history gal stones recommended ultrasound on the abdomen and liver function test, vitals, BP132 or 88, pulse 92, oxygen 98%, priority low to medium."
+    },
+    {
+      "start": 124.62000000000396,
+      "end": 131.62000000000396,
+      "text": "That's all the current list. Please log all all four cases, assign them to the respective departments and notify the on duty doctor."
+    },
+    {
+      "start": 132.36000000000425,
+      "end": 133.00000000000423,
+      "text": "end of the report."
+    }
+  ]
+}

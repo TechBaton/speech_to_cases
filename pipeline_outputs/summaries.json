@@ -1,0 +1,27 @@
+[
+  {
+    "case_index": 1,
+    "text": "Hello, this is Devanj calling from the Central Patient Coordination Desk. I'm just doing a quick handover note for today's incoming patients. I'll go over the details one by one.",
+    "summary": "Case 1: Handover introduction – Hello, this is Devanj calling from the Central Patient Coordination Desk."
+  },
+  {
+    "case_index": 2,
+    "text": "First patient. The name is Mr Rajesh Kumar, age 58. He has been admitted for chest pain and shortness of breath. He has a known history of hypertension and type 2 diabetes. is vitals on arrival. Blood pressure 168 over 102, oxygen saturation 89% pulse 112. We need to schedule an urgent cardiology evaluation and arrange an ECG, troponin test and chest x-ray priority high.",
+    "summary": "Case 2: Mr Rajesh Kumar, 58-year-old male. Presenting with chest pain and shortness of breath. Vitals: BP 168/102, SpO₂ 89%, HR 112. Priority: high. Plan: chest x-ray, ecg, troponin. Destination: cardiology, orthopedics, radiology."
+  },
+  {
+    "case_index": 3,
+    "text": "Second patient, the patient name is Ms. Arthivarma age 32. She is coming in after a road accident. Primary concerns include left arm fracture, mild concussion symptoms and multiple abrasions. Vitals BP 118 over 74, Oxygen 97% Pulse 86. We need orthopedic consultation. ct scan of the head and x-ray of the left arm priority medium",
+    "summary": "Case 3: Ms. Arthivarma, 32-year-old female. Presenting with a road accident. Vitals: BP 118/74, SpO₂ 97%, HR 86. Priority: medium. Plan: ct scan, x-ray. Destination: orthopedics, radiology."
+  },
+  {
+    "case_index": 4,
+    "text": "3rd patient, this is baby Rohan, male, 2 years old. The mother reports persistent fever, vomiting and reduced activity for the last 24 hours. Temperatures recorded at home was 102.5 Fahrenheit. Current vitals pulse 130 oxygen 95 percent doctor requested CBC urine test and an immediate pediatric consultation. Priority high.",
+    "summary": "Case 4: Baby Rohan, 2-year-old male. Presenting with persistent fever, vomiting and reduced activity for the last 24 hours. Vitals: SpO₂ 95%, HR 130, T 39.2°C. Priority: high. Plan: cbc, urine test. Destination: pediatrics."
+  },
+  {
+    "case_index": 5,
+    "text": "4th patient, named Mrs. Shalning Gupta, age 47, she complains of severe low abdomen pain and nausea. Known history gallstones recommended ultrasound on the abdomen and liver function test, vitals, 132/88, pulse 92, oxygen 98%, priority low to medium. That's all the current list. Please log all all four cases, assign them to the respective departments and notify the on duty doctor. end of the report.",
+    "summary": "Case 5: Mrs. Shalning Gupta, 47-year-old female. Presenting with severe low abdomen pain and nausea. Vitals: SpO₂ 98%, HR 92. Priority: low. Plan: ultrasound. Destination: radiology."
+  }
+]
